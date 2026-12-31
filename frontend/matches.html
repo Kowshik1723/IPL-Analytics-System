@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Analytics - Match Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 IPL Analytics System</h1>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="players.html">Players</a>
+            <a href="teams.html">Teams</a>
+            <a href="matches.html">Matches</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>IPL Match Management</h2>
+
+        <button onclick="showAddMatchForm()">
+            + Add New Match
+        </button>
+
+        <div id="matchFormContainer"></div>
+
+        <div id="matchesContainer">
+            <p>Loading matches...</p>
+        </div>
+    </main>
+
+    <script src="matches.js"></script>
+</body>
+</html>

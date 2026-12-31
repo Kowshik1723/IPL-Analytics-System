@@ -1,0 +1,511 @@
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #334155;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Main content */
+main {
+    padding: 35px;
+}
+
+main h2 {
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+/* Statistics cards container */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Individual statistics card */
+.stat-card {
+    background-color: #1e293b;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.stat-card h3 {
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    color: #38bdf8;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Analytics section */
+.analytics {
+    background-color: #1e293b;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+}
+
+.analytics h2 {
+    margin-bottom: 15px;
+}
+
+.analytics p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #94a3b8;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
+
+
+/* Player cards */
+.player-card {
+    background-color: #0f172a;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.player-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+.player-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.player-card p {
+    color: #cbd5e1;
+    margin-top: 6px;
+}
+
+/* Day 12 - Professional Analytics Dashboard */
+
+/* Arrange analytics cards in a grid */
+#topScorers,
+#topWicketTakers,
+#teamPerformance {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Professional analytics cards */
+.player-card {
+    background: linear-gradient(145deg, #1e293b, #172033);
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.player-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.12);
+}
+
+/* Card headings */
+.player-card h3 {
+    color: #38bdf8;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* Card details */
+.player-card p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+/* Responsive layout for tablets */
+@media (max-width: 900px) {
+    #topScorers,
+    #topWicketTakers,
+    #teamPerformance {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Responsive layout for mobile phones */
+@media (max-width: 600px) {
+    #topScorers,
+    #topWicketTakers,
+    #teamPerformance {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Highlight top 3 positions */
+
+/* Gold - 1st position */
+#topScorers .player-card:nth-child(1),
+#topWicketTakers .player-card:nth-child(1) {
+    border: 2px solid #facc15;
+}
+
+/* Silver - 2nd position */
+#topScorers .player-card:nth-child(2),
+#topWicketTakers .player-card:nth-child(2) {
+    border: 2px solid #cbd5e1;
+}
+
+/* Bronze - 3rd position */
+#topScorers .player-card:nth-child(3),
+#topWicketTakers .player-card:nth-child(3) {
+    border: 2px solid #cd7f32;
+}
+
+
+/* Day 12 - Team Performance Styling */
+
+#teamPerformance .player-card {
+    border-left: 4px solid #38bdf8;
+}
+
+/* Highlight win percentage */
+#teamPerformance .player-card p:last-child {
+    color: #4ade80;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Highlight unbeaten teams */
+#teamPerformance .player-card p:last-child {
+    letter-spacing: 0.3px;
+}
+
+
+/* Day 12 - Analytics Section Headings */
+
+.analytics h2 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #334155;
+}
+
+/* Smooth spacing between sections */
+.analytics {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+
+/* Chart display area */
+
+.chart-container {
+    position: relative;
+    height: 420px;
+    width: 100%;
+    background-color: #1e293b;
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+}
+
+.chart-container h3 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+
+/* ==========================================
+   DAY 15 - PLAYERS MANAGEMENT PAGE
+========================================== */
+
+#playerSearch {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 18px;
+    margin: 25px 0;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background-color: #1e293b;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+#playerSearch:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+}
+
+#playersContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+#playersContainer .player-card {
+    background: linear-gradient(145deg, #1e293b, #172033);
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+    transition: 0.3s ease;
+}
+
+#playersContainer .player-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+}
+
+#playersContainer .player-card h3 {
+    color: #38bdf8;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+#playersContainer .player-card p {
+    color: #cbd5e1;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+
+/* ==========================================
+   DAY 23 - PROFESSIONAL IPL DASHBOARD
+   Dashboard page only
+========================================== */
+
+body:has(.stats-container) {
+    background: #0b1120;
+}
+
+/* Dashboard header */
+body:has(.stats-container) header {
+    background: linear-gradient(135deg, #172554, #1e293b);
+    padding: 40px 20px;
+}
+
+body:has(.stats-container) header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+/* Dashboard navigation */
+body:has(.stats-container) nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #334155;
+}
+
+body:has(.stats-container) nav a {
+    font-weight: bold;
+}
+
+/* Dashboard main area */
+body:has(.stats-container) main {
+    max-width: 1450px;
+    margin: auto;
+    padding: 40px 30px;
+}
+
+body:has(.stats-container) main > h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* Statistics cards */
+body:has(.stats-container) .stats-container {
+    gap: 24px;
+}
+
+body:has(.stats-container) .stat-card {
+    background: linear-gradient(145deg, #1e293b, #172554);
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+body:has(.stats-container) .stat-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+body:has(.stats-container) .stat-card p {
+    font-size: 34px;
+}
+
+/* Analytics sections */
+body:has(.stats-container) .analytics {
+    background: linear-gradient(145deg, #1e293b, #111c31);
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 16px;
+    border: 1px solid #334155;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+body:has(.stats-container) .analytics h2 {
+    font-size: 26px;
+}
+
+/* Analytics player and team cards */
+body:has(.stats-container) #topScorers .player-card,
+body:has(.stats-container) #topWicketTakers .player-card,
+body:has(.stats-container) #teamPerformance .player-card {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+body:has(.stats-container) .player-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+
+/* Charts */
+body:has(.stats-container) .chart-container {
+    background: #0b1120;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Dashboard footer */
+body:has(.stats-container) footer {
+    border-top: 1px solid #334155;
+    padding: 25px;
+}
+
+/* Responsive dashboard */
+@media (max-width: 900px) {
+    body:has(.stats-container) .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    body:has(.stats-container) main {
+        padding: 20px 12px;
+    }
+
+    body:has(.stats-container) .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    body:has(.stats-container) .analytics {
+        padding: 18px;
+    }
+
+    body:has(.stats-container) header h1 {
+        font-size: 26px;
+    }
+
+    body:has(.stats-container) .chart-container {
+        height: 320px;
+        padding: 12px;
+    }
+}

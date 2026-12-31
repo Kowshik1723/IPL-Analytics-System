@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IPL Analytics System</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🏏 IPL Analytics System</h1>
+        <p>Indian Premier League Statistics Dashboard</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Players</a>
+        <a href="#">Teams</a>
+        <a href="#">Matches</a>
+        <a href="#">Analytics</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <h2>Dashboard Overview</h2>
+
+        
+
+<!-- Professional Dashboard Statistics -->
+<section class="stats-container">
+
+    <div class="stat-card">
+        <div class="stat-icon">🏆</div>
+        <h3>Total Teams</h3>
+        <p id="totalTeams">Loading...</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">🏏</div>
+        <h3>Total Players</h3>
+        <p id="totalPlayers">Loading...</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">📅</div>
+        <h3>Total Matches</h3>
+        <p id="totalMatches">Loading...</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-icon">🥇</div>
+        <h3>Season</h3>
+        <p>2024</p>
+    </div>
+
+</section>
+
+        <!-- Top Run Scorers Section -->
+        <section class="analytics">
+
+            <h2>🏏 Top Run Scorers</h2>
+
+            <div id="topScorers">
+                <p>Loading top scorers...</p>
+            </div>
+
+            <!-- Top Run Scorers Chart -->
+            <div class="chart-container">
+
+                <h3>📊 Top 10 Run Scorers Chart</h3>
+
+                <canvas id="topScorersChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- Top Wicket Takers Section -->
+        <section class="analytics">
+
+            <h2>🎯 Top Wicket Takers</h2>
+
+            <div id="topWicketTakers">
+                <p>Loading top wicket takers...</p>
+            </div>
+
+            <!-- Top Wicket Takers Chart -->
+            <div class="chart-container">
+
+                <h3>🎯 Top 10 Wicket Takers Chart</h3>
+
+                <canvas id="topWicketTakersChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        
+<!-- Team Performance Section -->
+<section class="analytics">
+
+    <h2>🏆 Team Performance</h2>
+
+    <div id="teamPerformance">
+        <p>Loading team performance...</p>
+    </div>
+
+    <!-- Team Win Percentage Chart -->
+    <div class="chart-container">
+
+        <h3>🏆 IPL Team Win Percentage Chart</h3>
+
+        <canvas id="teamPerformanceChart"></canvas>
+
+    </div>
+
+</section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            IPL Analytics System |
+            Built with Java, Spring Boot and MySQL
+        </p>
+    </footer>
+
+
+    <!-- Chart.js Library -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Our JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

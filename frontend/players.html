@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Analytics - Players</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 IPL Analytics System</h1>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="players.html">Players</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="analytics-section">
+
+            <h2>IPL Players Management</h2>
+            <p>Explore players registered in our IPL database.</p>
+            <!-- ADD NEW PLAYER BUTTON -->
+<button onclick="showAddPlayerForm()">
+    + Add New Player
+</button>
+
+<!-- ADD PLAYER FORM CONTAINER -->
+<div id="addPlayerForm"></div>
+
+            <!-- DAY 16: TOTAL PLAYERS COUNTER -->
+            <div class="player-stats">
+                <h3>Total Players</h3>
+                <h2 id="totalPlayers">0</h2>
+            </div>
+
+            <!-- PLAYER SEARCH -->
+            <input
+                type="text"
+                id="playerSearch"
+                placeholder="Search players by name..."
+            >
+
+            <!-- TEAM FILTER -->
+            <select id="teamFilter">
+                <option value="all">All Teams</option>
+                <option value="CSK">Chennai Super Kings</option>
+                <option value="MI">Mumbai Indians</option>
+                <option value="RCB">Royal Challengers Bengaluru</option>
+                <option value="KKR">Kolkata Knight Riders</option>
+                <option value="SRH">Sunrisers Hyderabad</option>
+                <option value="RR">Rajasthan Royals</option>
+                <option value="DC">Delhi Capitals</option>
+                <option value="PBKS">Punjab Kings</option>
+                <option value="GT">Gujarat Titans</option>
+                <option value="LSG">Lucknow Super Giants</option>
+            </select>
+
+            <!-- DAY 16: PLAYER ROLE FILTER -->
+            <select id="roleFilter">
+                <option value="all">All Roles</option>
+                <option value="Batsman">Batsman</option>
+                <option value="Bowler">Bowler</option>
+                <option value="All-rounder">All-rounder</option>
+                <option value="Wicketkeeper">Wicketkeeper</option>
+            </select>
+
+            <!-- DAY 17: PLAYER DETAILS SECTION -->
+            <div id="playerDetails"></div>
+
+            <!-- PLAYER CARDS -->
+            <div id="playersContainer">
+                <p>Loading players...</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>IPL Analytics System | Day 17</p>
+    </footer>
+
+    <script src="players.js"></script>
+
+</body>
+</html>

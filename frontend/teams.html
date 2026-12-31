@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Analytics - Team Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 IPL Analytics System</h1>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="players.html">Players</a>
+            <a href="teams.html">Teams</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h2>IPL Team Management</h2>
+
+        <button onclick="showAddTeamForm()">+ Add New Team</button>
+
+        <div id="teamFormContainer"></div>
+
+        <div id="teamsContainer">
+            <p>Loading teams...</p>
+        </div>
+
+    </main>
+
+    <script src="teams.js"></script>
+
+</body>
+</html>
